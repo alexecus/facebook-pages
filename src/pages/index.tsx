@@ -1,5 +1,5 @@
-import { ReactElement } from "react";
 import Link from "next/link";
+import { ReactElement } from "react";
 
 import Layout from "@/layout/layout";
 
@@ -10,7 +10,7 @@ const Home: NextPageWithLayout = () => {
     <div className="flex flex-1 items-center justify-center">
       <div className="flex flex-col gap-6 text-center">
         <div className="text-4xl font-light tracking-tighter text-gray-800">
-          Legal Documentation
+          Facebook Documentation
         </div>
 
         <div className="max-w-2xl text-gray-600">

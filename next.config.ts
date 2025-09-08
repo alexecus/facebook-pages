@@ -5,6 +5,8 @@ const nextConfig: NextConfig = {
   reactStrictMode: true,
   output: "export",
   trailingSlash: true,
+  basePath: "/facebook-pages",
+  assetPrefix: "/facebook-pages",
   images: {
     unoptimized: true,
   },
